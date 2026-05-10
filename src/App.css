@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eef2f7;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 12px 0;
+}
+
+.sidebar a:hover {
+  color: #38bdf8;
+}
+
+/* Main */
+.main {
+  flex: 1;
+}
+
+/* Topbar */
+.topbar {
+  background: white;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Content */
+.content {
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Image */
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+/* Button */
+.btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+/* Input */
+input {
+  padding: 10px;
+  margin: 6px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
